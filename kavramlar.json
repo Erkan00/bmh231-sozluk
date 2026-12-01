@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Akılda kalıcı alan adlarını bilgisayarların birbirini bulmak için kullandığı sayısal IP adreslerine çeviren sistemdir. İnternetin telefon rehberi gibi çalışır.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımızda sitenin sunucu IP'sini bulmak için arka planda DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Tarayıcının gönderdiği isteğe sunucunun verdiği yanıtın başarılı olup olmadığını gösteren üç basamaklı sayılardır. İsteğin sonucunu hızlıca anlamamızı sağlar.",
+    "ornek": "Sayfa sorunsuz açıldığında 200 OK, aranan sayfa sunucuda bulunamadığında ise 404 Not Found kodu döner."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasındaki veri alışverişini şifreleyerek güvenli hale getiren iletişim protokolüdür. Üçüncü kişilerin araya girip verileri okumasını engeller.",
+    "ornek": "Banka veya e-Devlet sitelerine girerken adres çubuğunda kilit simgesi görünmesi bağlantının HTTPS ile korunduğunu gösterir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git Version Control System",
+    "hafta": 4,
+    "tanim": "Kod dosyalarında yapılan değişiklikleri adım adım takip etmeye ve gerektiğinde eski sürümlere dönmeye yarayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "Projede yeni bir özellik denerken kodu bozduğumuzda git komutlarıyla çalışan bir önceki haline geri dönebiliriz."
+  },
+  {
+    "id": 5,
+    "terim": "Repository",
+    "ingilizce": "Git Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin tüm kod dosyalarının ve bu dosyalarda yapılan değişiklik geçmişinin saklandığı dijital proje klasörüdür.",
+    "ornek": "Bu ödev için GitHub üzerinde açtığımız bmh231-sozluk klasörü projenin uzak deposudur."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Git Commit",
+    "hafta": 4,
+    "tanim": "Proje dosyalarında yapılan değişikliklerin o anki halini kısa bir açıklama mesajıyla kayıt altına alma işlemidir. Oyundaki kayıt noktası gibi düşünülebilir.",
+    "ornek": "JSON dosyasını ekledikten sonra 'kavramlar.json eklendi' mesajıyla değişiklikleri depoya kaydetmek bir commit işlemidir."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfadaki içeriğin ne anlama geldiğini hem tarayıcıya hem de geliştiriciye açıkça belirten anlamlı etiketlerin kullanılmasıdır. Her yeri div ile sarmak yerine yapıyı bölümlere ayırır.",
+    "ornek": "Üst menü için nav, ana içerik alanı için main ve sayfa alt bilgisi için footer etiketlerini kullanmak semantik yapıya örnektir."
+  },
+  {
+    "id": 8,
+    "terim": "CSS Flexbox",
+    "ingilizce": "CSS Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Sayfa içindeki öğeleri tek bir eksende (yatay veya dikey) kolayca hizalamaya ve aralarındaki boşlukları dağıtmaya yarayan CSS düzen modelidir.",
+    "ornek": "Üst menüdeki logoyu sola, linkleri sağa yaslamak ve dikeyde ortalamak için display: flex kullanılır."
+  },
+  {
+    "id": 9,
+    "terim": "Responsive Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Web sitelerinin telefon, tablet ve masaüstü gibi farklı ekran boyutlarına göre düzenini otomatik uyarlamasını sağlayan tasarım yaklaşımıdır.",
+    "ornek": "Bilgisayarda yan yana duran üç kavram kartının telefon ekranında alt alta dizilmesi responsive tasarım sayesinde olur."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini hafızada ağaç yapısında nesnelere dönüştürdüğü modeldir. JavaScript bu ağaca erişerek sayfa içeriğini ve stilini anlık değiştirebilir.",
+    "ornek": "Bir butona tıklandığında JavaScript ile sayfadaki bir başlığın metnini veya rengini değiştirmek DOM manipülasyonudur."
+  },
+  {
+    "id": 11,
+    "terim": "Event Listener",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, tuşa basma veya kaydırma gibi etkileşimleri dinleyen ve olay gerçekleştiğinde ilgili fonksiyonu çalıştıran yapıdır.",
+    "ornek": "Arama kutusuna her harf yazıldığında listeyi filtrelemek için input olayına bir dinleyici bağlanır."
+  },
+  {
+    "id": 12,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan, hem insanların rahat okuyabildiği hem de yazılımların kolayca işleyebildiği hafif veri değişim formatıdır.",
+    "ornek": "Sözlükteki terimleri, haftaları ve açıklamaları tuttuğumuz kavramlar.json dosyası bu formatta hazırlanmıştır."
+  },
+  {
+    "id": 13,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sayfayı tamamen yenilemeden arka planda sunucuya istek atmayı ve JSON gibi verileri asenkron olarak çekmeyi sağlayan arayüzdür.",
+    "ornek": "Sayfa açıldığında kavramlar.json dosyasındaki verileri okuyup ekrana kart olarak basmak için fetch fonksiyonu kullanılır."
+  },
+  {
+    "id": 14,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Kullanıcı site içinde gezinirken sunucudan her seferinde yeni HTML sayfası istemek yerine tek bir sayfa üzerinde içeriği JavaScript ile dinamik güncelleyen web uygulamasıdır.",
+    "ornek": "Bir menüye tıklandığında tarayıcı sekmesinin yenilenmeden sadece orta alandaki içeriğin anında değişmesi SPA yapısını gösterir."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen Tabanlı Mimari",
+    "ingilizce": "Component-Based Architecture",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzünü tekrar kullanılabilir, kendi mantığına ve tasarımına sahip bağımsız küçük parçalara bölerek geliştirme yöntemidir.",
+    "ornek": "Sözlük sitesindeki her bir terim kutucuğunu tek bir kart bileşeni olarak tasarlayıp tüm kavramlar için aynı şablonu kullanmak buna örnektir."
+  }
+]
