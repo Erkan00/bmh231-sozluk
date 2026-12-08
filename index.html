@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü - Erkan Doğan</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-bilgi">
+    <div class="kapsayici">
+      <h1>BMH231 Web Programlama Kavram Sözlüğü</h1>
+      <p class="aciklama">Web geliştirme sürecinde temel ağ protokollerinden modern render stratejilerine kadar sık kullanılan terimlerin özet rehberi.</p>
+      <p class="hazirlayan">Hazırlayan: Erkan Doğan</p>
+    </div>
+  </header>
+
+  <section class="arac-cubugu-alani" aria-label="Arama ve Filtreleme">
+    <div class="kapsayici arac-cubugu">
+      <div class="arama-grubu">
+        <label for="kavram-ara">Kavram Ara:</label>
+        <input type="search" id="kavram-ara" name="q" placeholder="Terim veya açıklama yazın...">
+      </div>
+
+      <div class="hafta-butonlari" role="group" aria-label="Hafta Süzgeci">
+        <button type="button" class="aktif">Tümü</button>
+        <button type="button">Hafta 3</button>
+        <button type="button">Hafta 4</button>
+        <button type="button">Hafta 5</button>
+        <button type="button">Hafta 6</button>
+        <button type="button">Hafta 7</button>
+        <button type="button">Hafta 9</button>
+        <button type="button">Hafta 10</button>
+        <button type="button">Hafta 11</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <section class="kart-listesi" aria-label="Kavram Kartları">
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+          <span class="etiket">Hafta 3</span>
+        </div>
+        <p class="tanim">Akılda kalıcı alan adlarını bilgisayarların birbirini bulmak için kullandığı sayısal IP adreslerine çeviren sistemdir. İnternetin telefon rehberi gibi çalışır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazdığımızda sitenin sunucu IP'sini bulmak için arka planda DNS sorgusu yapılır.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+          <span class="etiket">Hafta 5</span>
+        </div>
+        <p class="tanim">Sayfadaki içeriğin ne anlama geldiğini hem tarayıcıya hem de geliştiriciye açıkça belirten anlamlı etiketlerin kullanılmasıdır. Her yeri div ile sarmak yerine yapıyı bölümlere ayırır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Üst menü için nav, ana içerik alanı için main ve sayfa alt bilgisi için footer etiketlerini kullanmak semantik yapıya örnektir.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>Responsive Tasarım <span class="ingilizce">Responsive Web Design</span></h2>
+          <span class="etiket">Hafta 5</span>
+        </div>
+        <p class="tanim">Web sitelerinin telefon, tablet ve masaüstü gibi farklı ekran boyutlarına göre düzenini otomatik uyarlamasını sağlayan tasarım yaklaşımıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bilgisayarda yan yana duran üç kavram kartının telefon ekranında alt alta dizilmesi responsive tasarım sayesinde olur.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+          <span class="etiket">Hafta 10</span>
+        </div>
+        <p class="tanim">Web sayfasının HTML içeriğinin tarayıcı yerine sunucu tarafında oluşturulup istemciye hazır olarak gönderilmesi yöntemidir. İlk açılış hızını ve arama motoru görünürlüğünü artırır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir haber sitesine girildiğinde haber metninin sayfa kaynağında doğrudan görünmesi SSR kullanıldığını gösterir.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>SSG <span class="ingilizce">Static Site Generation</span></h2>
+          <span class="etiket">Hafta 10</span>
+        </div>
+        <p class="tanim">Sayfaların kullanıcı siteyi ziyaret etmeden önce, derleme (build) aşamasında statik HTML dosyaları olarak önceden üretilmesi yöntemidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> İçeriği sık değişmeyen bir ders notu veya dokümantasyon sitesinin GitHub Pages üzerinde barındırılması SSG mantığına benzer.</p>
+      </article>
+
+      <article class="kart">
+        <div class="kart-ust">
+          <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
+          <span class="etiket">Hafta 11</span>
+        </div>
+        <p class="tanim">İstemci ile sunucu arasında HTTP metotları (GET, POST, PUT, DELETE) kullanarak standart kurallarla veri alışverişi yapılmasını sağlayan mimari yaklaşımdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bir mobil uygulamanın sunucudaki /api/kavramlar adresine GET isteği atarak listeyi JSON formatında alması REST API kullanımıdır.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>BMH231 Web Programlama | Öğrenci No: 16008125032 | 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
