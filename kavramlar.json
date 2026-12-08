@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Kullanıcı arayüzünü tekrar kullanılabilir, kendi mantığına ve tasarımına sahip bağımsız küçük parçalara bölerek geliştirme yöntemidir.",
     "ornek": "Sözlük sitesindeki her bir terim kutucuğunu tek bir kart bileşeni olarak tasarlayıp tüm kavramlar için aynı şablonu kullanmak buna örnektir."
+  },
+  {
+    "id": 16,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının HTML içeriğinin tarayıcı yerine sunucu tarafında oluşturulup istemciye hazır olarak gönderilmesi yöntemidir. İlk açılış hızını ve arama motoru görünürlüğünü artırır.",
+    "ornek": "Bir haber sitesine girildiğinde haber metninin sayfa kaynağında doğrudan görünmesi SSR kullanıldığını gösterir."
+  },
+  {
+    "id": 17,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucudan boş bir HTML iskeleti ile JavaScript dosyalarının gönderildiği ve sayfa içeriğinin kullanıcının tarayıcısında oluşturulduğu render stratejisidir.",
+    "ornek": "Sayfa kaynağını görüntülediğimizde sadece kök bir div etiketi görüp içeriğin sonradan ekrana gelmesi CSR yapısına örnektir."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların kullanıcı siteyi ziyaret etmeden önce, derleme (build) aşamasında statik HTML dosyaları olarak önceden üretilmesi yöntemidir.",
+    "ornek": "İçeriği sık değişmeyen bir ders notu veya dokümantasyon sitesinin GitHub Pages üzerinde barındırılması SSG mantığına benzer."
+  },
+  {
+    "id": 19,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi arayüz kütüphanelerinin üzerine inşa edilen; yönlendirme, sunucu taraflı render ve veri çekme gibi özellikleri hazır sunan çatı yapılardır.",
+    "ornek": "React tabanlı projelerde SSR ve dosya tabanlı yönlendirme kullanmak için Next.js tercih edilmesi buna örnektir."
+  },
+  {
+    "id": 20,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucuda üretilip tarayıcıya gönderilen statik HTML öğelerine, istemci tarafında JavaScript olay dinleyicilerinin bağlanarak sayfanın etkileşimli hale getirilmesi sürecidir.",
+    "ornek": "Ekranda hemen görünen bir butonun JavaScript yüklendikten sonra tıklanabilir hale gelmesi hydration ile gerçekleşir."
+  },
+  {
+    "id": 21,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ile sunucu arasında HTTP metotları (GET, POST, PUT, DELETE) kullanarak standart kurallarla veri alışverişi yapılmasını sağlayan mimari yaklaşımdır.",
+    "ornek": "Bir mobil uygulamanın sunucudaki /api/kavramlar adresine GET isteği atarak listeyi JSON formatında alması REST API kullanımıdır."
+  },
+  {
+    "id": 22,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen istek ile sunucunun vereceği yanıt arasında çalışan, kimlik doğrulama veya kayıt tutma gibi ara işlemleri yürüten yazılım katmanıdır.",
+    "ornek": "Kullanıcının giriş yapıp yapmadığını kontrol edip yetkisiz kişileri profil sayfasına sokmayan ara yazılım bir middleware örneğidir."
+  },
+  {
+    "id": 23,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını doğrudan SQL sorguları yazmak yerine programlama dilindeki nesneler ve sınıflar üzerinden yönetmeyi sağlayan tekniktir.",
+    "ornek": "Backend kodunda INSERT INTO yazmak yerine kavram.kaydet() gibi nesne metotlarıyla veritabanına kayıt eklemek ORM ile yapılır."
+  },
+  {
+    "id": 24,
+    "terim": "Veritabanı İndeksi",
+    "ingilizce": "Database Index",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarındaki arama ve sorgulama işlemlerini hızlandırmak için belirli sütunlar üzerinde oluşturulan özel veri yapısıdır.",
+    "ornek": "Milyonlarca kayıt arasından kullanıcıyı e-posta adresine göre milisaniyeler içinde bulmak için e-posta sütununa indeks eklenir."
+  },
+  {
+    "id": 25,
+    "terim": "JWT",
+    "ingilizce": "JSON Web Token",
+    "hafta": 11,
+    "tanim": "Kullanıcı kimlik doğrulama ve yetkilendirme bilgilerini taraflar arasında dijital olarak imzalanmış JSON nesnesi şeklinde güvenli taşıyan standarttır.",
+    "ornek": "Sisteme giriş yaptıktan sonra sunucunun tarayıcıya verdiği token bilgisinin sonraki her istekte başlık içinde gönderilmesi JWT kullanımıdır."
   }
 ]
