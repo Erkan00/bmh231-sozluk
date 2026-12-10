@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #0d0914;
+  color: #f3e8ff;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.kapsayici {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+
+.ust-bilgi {
+  background: linear-gradient(135deg, #1a0f2e 0%, #2e1065 100%);
+  color: #faf5ff;
+  padding: 28px 0;
+  border-bottom: 3px solid #9333ea;
+}
+
+.ust-bilgi h1 {
+  font-size: 1.75rem;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.ust-bilgi .aciklama {
+  color: #ddd6fe;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.ust-bilgi .hazirlayan {
+  font-size: 0.9rem;
+  color: #c084fc;
+  font-weight: 600;
+}
+
+
+.arac-cubugu-alani {
+  background-color: #150e24;
+  border-bottom: 1px solid #3b2667;
+  padding: 16px 0;
+}
+
+.arac-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.arama-grubu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.arama-grubu label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #e9d5ff;
+}
+
+.arama-grubu input[type="search"] {
+  background-color: #1f1635;
+  color: #f3e8ff;
+  padding: 8px 12px;
+  border: 1px solid #583b96;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  min-width: 220px;
+  max-width: 100%;
+}
+
+.arama-grubu input[type="search"]::placeholder {
+  color: #a78bfa;
+}
+
+.arama-grubu input[type="search"]:focus {
+  outline: 2px solid #a855f7;
+  border-color: #a855f7;
+}
+
+.hafta-butonlari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hafta-butonlari button {
+  background-color: #24193d;
+  color: #e9d5ff;
+  border: 1px solid #4c3282;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.hafta-butonlari button:hover {
+  background-color: #36245c;
+  border-color: #7e22ce;
+}
+
+.hafta-butonlari button.aktif {
+  background-color: #7e22ce;
+  color: #ffffff;
+  border-color: #a855f7;
+}
+
+
+main {
+  flex: 1;
+  padding-top: 24px;
+  padding-bottom: 36px;
+}
+
+.kart-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.kart {
+  background-color: #181029;
+  border: 1px solid #35225c;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.kart:hover {
+  transform: translateY(-2px);
+  border-color: #7e22ce;
+}
+
+.kart-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.kart h2 {
+  font-size: 1.2rem;
+  color: #faf5ff;
+}
+
+.kart .ingilizce {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #c4b5fd;
+  margin-top: 2px;
+}
+
+.etiket {
+  background-color: #3b0764;
+  color: #e9d5ff;
+  border: 1px solid #7e22ce;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.kart .tanim {
+  font-size: 0.95rem;
+  color: #e2d9f3;
+}
+
+.kart .ornek {
+  font-size: 0.88rem;
+  color: #ede9fe;
+  background-color: #22173a;
+  border-left: 3px solid #a855f7;
+  padding: 8px 10px;
+  border-radius: 0 6px 6px 0;
+  margin-top: auto;
+}
+
+.kart .ornek strong {
+  color: #d8b4fe;
+}
+
+
+.alt-bilgi {
+  background-color: #120b20;
+  color: #c4b5fd;
+  border-top: 1px solid #35225c;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 400px) {
+  .ust-bilgi h1 {
+    font-size: 1.4rem;
+  }
+
+  .arama-grubu,
+  .arama-grubu input[type="search"] {
+    width: 100%;
+  }
+}
